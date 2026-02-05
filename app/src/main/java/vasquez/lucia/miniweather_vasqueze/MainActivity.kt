@@ -25,5 +25,25 @@ class MainActivity : AppCompatActivity() {
         val tvWeather: TextView = findViewById<TextView>(R.id.tvWeather)
         val ivWeather: ImageView = findViewById<ImageView>(R.id.ivWeather)
 
+        tvGreeting.text = "¡Buen día!"
+        tvGreeting.setTextColor(Color.WHITE)
+
+        tvCity.text = "CD. Obregon"
+        tvCity.setTextColor(resources.getColor(R.color.mustard, null))
+        tvTemperature.text = "30°C"
+        tvWeather.text = "Soleado"
+        ivWeather.setImageResource(R.drawable.ic_sunny)
+        ivWeather.setOnClickListener {
+            tvWeather.text = "Lluvioso"
+            tvTemperature.text = "24°C"
+            ivWeather.setImageResource(R.drawable.ic_rainy)
+        }
+
+        tvCity.setOnClickListener {
+            val intent = Intent(this, SecondActivity::class.java)
+            startActivity(intent)
+        }
+
+
     }
 }
