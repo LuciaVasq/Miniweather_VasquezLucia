@@ -1,5 +1,6 @@
 package vasquez.lucia.miniweather_vasqueze
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.ImageView
 import android.widget.TextView
@@ -26,10 +27,8 @@ class MainActivity : AppCompatActivity() {
         val ivWeather: ImageView = findViewById<ImageView>(R.id.ivWeather)
 
         tvGreeting.text = "¡Buen día!"
-        tvGreeting.setTextColor(Color.WHITE)
 
         tvCity.text = "CD. Obregon"
-        tvCity.setTextColor(resources.getColor(R.color.mustard, null))
         tvTemperature.text = "30°C"
         tvWeather.text = "Soleado"
         ivWeather.setImageResource(R.drawable.ic_sunny)
